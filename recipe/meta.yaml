@@ -1,5 +1,5 @@
 {% set name = "atlassian-python-api" %}
-{% set version = "5.0.7" %}
+{% set version = "5.0.8" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 95ca782a214a0549dc1145dcb805af039a815cdbd753f9de813515b809cfb3b1
+  sha256: b970129e8699b74a3ba8e73076826fc3c83f4e312dafcca8514d260bd2fc54fc
 
 build:
   number: 0
