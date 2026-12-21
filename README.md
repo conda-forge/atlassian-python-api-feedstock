@@ -9,6 +9,8 @@ Package license: Apache-2.0
 
 Summary: Python Atlassian REST API Wrapper
 
+Development: https://github.com/atlassian-api/atlassian-python-api
+
 Current build status
 ====================
 
