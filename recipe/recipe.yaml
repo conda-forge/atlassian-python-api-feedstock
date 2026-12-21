@@ -1,0 +1,54 @@
+schema_version: 1
+
+context:
+  version: "5.0.8"
+
+package:
+  name: atlassian-python-api
+  version: ${{ version }}
+
+source:
+  url: https://files.pythonhosted.org/packages/source/a/atlassian-python-api/atlassian_python_api-${{ version }}.tar.gz
+  sha256: b970129e8699b74a3ba8e73076826fc3c83f4e312dafcca8514d260bd2fc54fc
+
+build:
+  number: 1
+  noarch: python
+  script: ${{ PYTHON }} -m pip install . -vv
+
+requirements:
+  host:
+    - python ${{ python_min }}.*
+    - pip
+    - setuptools
+  run:
+    - python >=${{ python_min }}
+    - beautifulsoup4
+    - deprecated
+    - jmespath
+    - oauthlib
+    - requests
+    - requests-oauthlib
+    - requests-kerberos
+    - typing-extensions
+
+tests:
+  - python:
+      imports:
+        - atlassian
+      pip_check: true
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
+
+about:
+  homepage: https://github.com/atlassian-api/atlassian-python-api
+  repository: https://github.com/atlassian-api/atlassian-python-api
+  summary: Python Atlassian REST API Wrapper
+  license: Apache-2.0
+  license_file: LICENSE
+
+extra:
+  recipe-maintainers:
+    - dbast
+    - epilif1017a
