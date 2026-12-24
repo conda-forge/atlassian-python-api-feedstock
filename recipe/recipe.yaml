@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "5.0.9"
+  version: "5.0.10"
 
 package:
   name: atlassian-python-api
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/a/atlassian-python-api/atlassian_python_api-${{ version }}.tar.gz
-  sha256: 96f8987925d547dec4752b0236a196df011c17ca2377d573577adde3349ed26d
+  sha256: 5f1854c96e6dcf7afa643c229430782c7db31446ad394ffa7535e501846f900e
 
 build:
   number: 0
